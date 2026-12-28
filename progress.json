@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-28T07:16:53.074Z",
+  "items": {
+    "intuition:at-least-one-right": {
+      "kind": "intuition",
+      "id": "at-least-one-right",
+      "title": "At least one right",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/at-least-one-right",
+      "path": "intuition/at-least-one-right-at-least-one-right",
+      "first_solved_at": "2026-12-28T07:16:49.362Z",
+      "last_pushed_at": "2026-12-28T07:16:49.362Z",
+      "language": "python",
+      "lines": 19
+    }
+  }
+}
